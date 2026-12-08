@@ -72,20 +72,21 @@ It records:
 
 ## Status right now
 
-**As of 2026-12-08 (planning phase, six days before the build window).**
+**As of 2026-12-08 — planning complete, build not started.**
 
-- **No confirmed Nexus access yet.** The official site says "Register and claim your
-  Nexus Pro pass or credits" and "Mon, Dec 14 — Nexus access goes out", while Luma says
-  access is for *accepted builders*. Whether approval gates the pass is unresolved
-  (verification in progress). Treat credentials as unavailable until a teammate
-  personally holds them; do not plan work that depends on a login we have not done.
+- **Decision made:** [Second Look](PRD.md), a denial-letter → cited appeal-packet
+  co-pilot. Fallback: Test-Gap Agent. Rationale in the
+  [research report](research/fireworks-ultra-fast-buildathon.md).
+- **No confirmed Nexus access yet.** The pass is provisioned at registration, but rules §1
+  requires approval before competing and applications can be waitlisted. Card/renewal
+  terms are officially unconfirmed. Treat credentials as unavailable until a teammate
+  personally holds them.
+- **Ultra-fast is earned, not granted** — daily challenges Dec 15–19. Assume it is
+  unavailable before Dec 16 and do not build a demo that needs it.
 - **Team composition must be 3–5 people**, each registered individually with a shared
-  team code. Roster and codes are tracked outside this repo for privacy; confirm before
-  the deadline.
-- **No product code yet.** Rules require the project to be started during the build
-  period (from Dec 14), so pre-build work is research, design, and scaffolding only.
-- **Planning work is complete when** the ranked concept list, decision memo, PRD, and
-  demo scenario exist in this repo.
+  team code. Roster and codes are tracked outside this repo for privacy.
+- **No product code yet.** Rules require the project to start during the build period
+  (from Dec 14), so pre-build work is research, design, and scaffolding only.
 
 ---
 

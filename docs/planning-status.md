@@ -1,61 +1,61 @@
 # Planning status
 
 This is **our own planning schedule**, not an organiser appointment or deadline. The only
-fixed dates are the official ones in [event-brief.md](event-brief.md). Everything here can
-move; the repo records what is actually done, not what was hoped for.
+fixed dates are the official ones in [event-brief.md](event-brief.md).
 
-## Milestones
+## Milestones — complete 2026-12-08
 
-### 1. Ideation — ranked candidate list
+### 1. Ideation — ranked candidate list ✅
 
-- [ ] Generate 20–30 candidate concepts
-- [ ] Map competitors, gaps, and likely demand
-- [ ] Estimate engineering complexity, demo potential, zero-budget feasibility
-- [ ] Follow up on team applications *(logistics, not research — see open items)*
+- [x] Generated 29 candidate concepts
+- [x] Mapped competitors, gaps, and likely demand
+- [x] Estimated engineering complexity, demo potential, zero-budget feasibility
+- [ ] Follow up on team applications *(logistics, not research — still open; see below)*
 
-**Deliverable:** ranked candidate list → section in [research/](research/).
+**Deliverable:** [research report §6](../research/fireworks-ultra-fast-buildathon.md).
 
-### 2. Opportunity map — evidence-backed
+### 2. Opportunity map — evidence-backed ✅
 
-- [ ] Research high-value, underserved problems globally
-- [ ] Identify potential users, current workflows, pain severity, alternatives
-- [ ] Collect credible evidence; interview prospects where possible
+- [x] Researched high-value, underserved problems globally
+- [x] Identified users, current workflows, pain severity, alternatives
+- [x] Collected credible evidence; interviews **not** done (stated limitation)
 
-**Deliverable:** evidence-backed opportunity map → section in [research/](research/).
+**Deliverable:** [research report §5](../research/fireworks-ultra-fast-buildathon.md).
 
-### 3. Selection — decision memo
+### 3. Selection — decision memo ✅
 
-- [ ] Score ideas against a 100-point rubric
-- [ ] Shortlist three; challenge assumptions and risks
-- [ ] Select one with a clear user, a measurable outcome, and a seven-day scope
+- [x] Scored ideas against a 100-point rubric
+- [x] Shortlisted three; challenged assumptions and risks
+- [x] Selected one with a clear user, measurable outcome, seven-day scope
 
-**Deliverable:** decision memo plus fallback concept → section in [research/](research/).
+**Deliverable:** [research report §7–8](../research/fireworks-ultra-fast-buildathon.md).
+Selected: **Second Look**. Fallback: **Test-Gap Agent**.
 
-### 4. Product specification — PRD draft
+### 4. Product specification — PRD draft ✅
 
-Target: **Wednesday, 9 December 2026** (personal target).
-
-- [ ] Define user personas, problem, positioning, key workflows
-- [ ] Specify MVP, non-goals, acceptance criteria
-- [ ] Define benchmark and demo scenario
+- [x] Personas, problem, positioning, key workflows
+- [x] MVP, non-goals, acceptance criteria
+- [x] Benchmark and demo scenario
 
 **Deliverable:** [PRD.md](../PRD.md).
 
-## Open items (own these outside the research)
+## What is still open
 
 | Item | Why it matters | Status |
 |---|---|---|
 | Team roster of 3–5 confirmed | Hard eligibility rule | Not recorded here — verify privately |
-| Every teammate applied with the same team code | Links the team's applications | Unknown |
-| Application approval received | Gates free Nexus access | Unknown |
+| Every teammate applied with the same team code | Links the team's applications | **Do this first** |
+| Application approval received | Required to compete; can be waitlisted | Unknown — no wave cadence published |
+| Card requirement for the event pass | Organizer says terms are TBC | Unknown |
 | Country/prize eligibility checked per teammate | Can block participation or payout | Unknown |
-| Kickoff date confirmed (Dec 14 vs Dec 15) | Sets the first legal build day | Contradictory sources |
-| Nexus onboarding done by each teammate | Per-teammate usage proof is required | Blocked on approval |
+| Ultra-fast enabled on our accounts | Earned via challenges Dec 15–19 | Not started |
+| Nexus onboarding by each teammate | Per-teammate usage proof is required | Blocked on access |
+| Video length / caption rules | Affects demo production | Unpublished |
 
 ## Working assumptions
 
-- Build window is **Dec 14–20**; submissions **Dec 21 07:59 UTC**.
-- No Nexus credentials before acceptance; planning must not depend on them.
-- Scoring rewards a concrete user and a working demo; token spend is worthless by rule.
-- Seven days includes submission production, so plan roughly 4–5 days of build and 2 days
-  of demo/evidence/packaging.
+- Build window **Dec 14–20**; submissions **Dec 21 07:59 UTC**.
+- The free pass is provisioned, but **competing requires approval**. Apply on day one.
+- **Ultra-fast is earned**, not granted; build so the demo does not depend on it.
+- Nexus is a **build-time** router; runtime latency is not a scoring axis.
+- Seven days includes submission production: roughly 4–5 days build, 2 days demo/evidence.

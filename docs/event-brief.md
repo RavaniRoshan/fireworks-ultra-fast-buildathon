@@ -92,13 +92,19 @@ latency, and which countries are eligible. See the logistics research section.
   23:00 UTC, and Fireworks enables Ultra-fast on approved accounts "by the following day"
   (home page, `/get-ultra-fast`). As of Dec 8 the challenge page says "No challenges
   released yet."
+- **Access ≠ admission.** The home page says "Everyone who registers gets 7 days of Nexus
+  Pro free"; rules §1 requires every teammate to "receive an approval before competing";
+  the waiver says applications may be approved, waitlisted, or declined. Reading: the pass
+  is provisioned broadly, but **competing requires approval**. Card and renewal terms for
+  the event pass are explicitly "still to be confirmed" (waiver) — do not repeat the
+  $1-hold-then-$8/month claim as fact.
 - Up to **$100,000** in prizes, subject to rules, prize verification, and geography
-  (event page, rules §11).
+  (event page, rules §11). The privacy notice suggests the pool can be calculated from
+  paid-account matching, so treat $100k as a ceiling, not a fixed number.
 
-**Conclusion as of 2026-12-08:** free access is real but *not in hand*: it goes out Dec 14,
-and the Ultra-fast mode itself must be earned through daily challenges after that. This
-repo records **no confirmed Nexus access**. Any plan that assumes credentials, free
-inference, or prize money before Dec 14 is unsupported.
+**Conclusion as of 2026-12-08:** the pass is free but not in hand, and **admission is not
+guaranteed**. Nothing in this repo may assume credentials, approval, free inference, or a
+fixed prize before a teammate personally holds them.
 
 ## 8. Operational constraints that shape the build
 
