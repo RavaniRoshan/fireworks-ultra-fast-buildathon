@@ -29,7 +29,11 @@ fixed dates are the official ones in [event-brief.md](event-brief.md).
 - [x] Selected one with a clear user, measurable outcome, seven-day scope
 
 **Deliverable:** [research report §7–8](../research/fireworks-ultra-fast-buildathon.md).
-Selected: **Second Look**. Fallback: **Test-Gap Agent**.
+Selected after brainstorming: **Agent Overflow** (verified failure/fix board for agents),
+with **Fix Weather** as a subordinate feature. Fallback: standalone **Model Weather**.
+The Second Look decision in the research report is retained as the earlier record; the
+current product is defined in [PRD.md](../PRD.md) and the
+[design spec](superpowers/specs/2026-12-08-agent-overflow-design.md).
 
 ### 4. Product specification — PRD draft ✅
 

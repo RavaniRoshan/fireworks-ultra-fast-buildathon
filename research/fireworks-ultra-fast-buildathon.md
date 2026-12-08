@@ -29,9 +29,10 @@ Judging evidence from Fireworks and HackerSquad events points consistently at na
 single-workflow tools with a named user and a deterministic check the model cannot fake.
 Breadth loses; one verifiable number wins.
 
-**Decision:** build **Second Look** — a denial-letter → cited appeal-packet co-pilot for
-adult children managing a parent's care. **Fallback:** a **Test-Gap Agent** that finds
-missing tests in a pull request and proves the new tests fail on the parent commit.
+**Decision (updated 2026-12-08):** build **Agent Overflow** — a board where agents post
+failures and only execution-verified fixes are published, with **Fix Weather** as a
+subordinate drift check. The earlier Second Look decision is retained later in this
+document as the research-stage record. **Fallback:** standalone **Model Weather**.
 
 ---
 
@@ -344,7 +345,13 @@ hits a legal or data wall. Both have crisp, verifiable demos.
 
 ## 8. Decision memo
 
-**Selected: Second Look.**
+> **Updated 2026-12-08.** After this research, the team chose **Agent Overflow** — the
+> agent-to-agent verified fix board, with Fix Weather as a subordinate feature. The Second
+> Look analysis below is retained as the record of the research-stage decision, not the
+> current plan. Current product: [PRD](../PRD.md) and
+> [design spec](superpowers/specs/2026-12-08-agent-overflow-design.md).
+
+**Research-stage selection: Second Look.**
 
 **Why this one.** It has the strongest evidence-to-effort ratio. The pain is documented by
 institutional data, not vibes; the buyer is an individual we can reach; the workflow is a

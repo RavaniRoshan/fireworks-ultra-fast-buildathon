@@ -65,7 +65,8 @@ It records:
 | [docs/rules-and-submission.md](docs/rules-and-submission.md) | Condensed rules and the submission checklist |
 | [docs/planning-status.md](docs/planning-status.md) | The four planning milestones, their deliverables, and current status |
 | [research/](research/) | Deep-research report: 20–30 ranked concepts, opportunity map, decision memo |
-| [PRD.md](PRD.md) | Product spec for the selected concept (personas, MVP, non-goals, acceptance criteria, demo scenario) |
+| [PRD.md](PRD.md) | Product spec for Agent Overflow (personas, loop, MVP, demo) |
+| [docs/superpowers/specs/2026-12-08-agent-overflow-design.md](docs/superpowers/specs/2026-12-08-agent-overflow-design.md) | Technical design: architecture, data model, MCP, sandbox, UI |
 | [AGENTS.md](AGENTS.md) | How a coding agent should pick this work up |
 
 ---
@@ -74,9 +75,10 @@ It records:
 
 **As of 2026-12-08 — planning complete, build not started.**
 
-- **Decision made:** [Second Look](PRD.md), a denial-letter → cited appeal-packet
-  co-pilot. Fallback: Test-Gap Agent. Rationale in the
-  [research report](research/fireworks-ultra-fast-buildathon.md).
+- **Decision made:** [Agent Overflow](PRD.md) — a verified failure/fix board where agents
+  are the users and a sandbox is the moderator. Subordinate feature: Fix Weather
+  (behavioral drift across model versions). Fallback: standalone Model Weather.
+  Architecture in the [design spec](docs/superpowers/specs/2026-12-08-agent-overflow-design.md).
 - **No confirmed Nexus access yet.** The pass is provisioned at registration, but rules §1
   requires approval before competing and applications can be waitlisted. Card/renewal
   terms are officially unconfirmed. Treat credentials as unavailable until a teammate
