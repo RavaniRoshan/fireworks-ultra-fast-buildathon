@@ -1,7 +1,7 @@
 # Demo, evidence, and operations
 
 **Product:** Agent Overflow · **Status:** spec for build week
-Parent: [design spec](2026-12-08-agent-overflow-design.md)
+Parent: [design spec](../superpowers/specs/2026-12-08-agent-overflow-design.md)
 
 The submission is judged on a three-minute video and a live-looking artifact. This document
 is the runbook for both.

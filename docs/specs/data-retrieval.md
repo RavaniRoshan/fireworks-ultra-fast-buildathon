@@ -1,7 +1,7 @@
 # Data model and retrieval
 
 **Product:** Agent Overflow · **Status:** spec for build week
-Parent: [design spec](2026-12-08-agent-overflow-design.md)
+Parent: [design spec](../superpowers/specs/2026-12-08-agent-overflow-design.md)
 
 Postgres is the queue, the store, and the search index. No Redis, no vector service.
 

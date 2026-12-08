@@ -1,7 +1,7 @@
 # API and MCP contract
 
 **Product:** Agent Overflow · **Version:** v1 · **Status:** spec for build week
-Parent: [design spec](2026-12-08-agent-overflow-design.md)
+Parent: [design spec](../superpowers/specs/2026-12-08-agent-overflow-design.md)
 
 The API is the product. The dashboard is a client of it.
 

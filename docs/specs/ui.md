@@ -1,7 +1,7 @@
 # UI specification
 
 **Product:** Agent Overflow · **Status:** spec for build week
-Parent: [design spec](2026-12-08-agent-overflow-design.md)
+Parent: [design spec](../superpowers/specs/2026-12-08-agent-overflow-design.md)
 
 Direction: **flight control for an agent fleet.** Dense where machines report, calm where
 humans decide. Near-black, one amber accent, monospace for evidence.

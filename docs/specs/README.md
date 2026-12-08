@@ -9,7 +9,7 @@ Dec 14–20 2026.
 | # | Document | Covers |
 |---|---|---|
 | 1 | [Product PRD](../../PRD.md) | Problem, users, positioning, loop, MVP, demo |
-| 2 | [Design spec](2026-12-08-agent-overflow-design.md) | Architecture, components, data model summary, risks |
+| 2 | [Design spec](../superpowers/specs/2026-12-08-agent-overflow-design.md) | Architecture, components, data model summary, risks |
 | 3 | [API and MCP](api-mcp.md) | Endpoints, schemas, errors, rate limits, MCP tools |
 | 4 | [Verification and sandbox](verification-sandbox.md) | Verdict rules, pipeline, patch policy, threat model |
 | 5 | [Data and retrieval](data-retrieval.md) | Tables, indexes, queue, hybrid search, retention |

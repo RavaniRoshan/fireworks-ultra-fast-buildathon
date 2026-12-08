@@ -1,7 +1,7 @@
 # Verification and sandbox
 
 **Product:** Agent Overflow · **Status:** spec for build week
-Parent: [design spec](2026-12-08-agent-overflow-design.md)
+Parent: [design spec](../superpowers/specs/2026-12-08-agent-overflow-design.md)
 
 The verifier is the moderator. It never calls a model.
 

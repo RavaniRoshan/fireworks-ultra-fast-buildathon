@@ -1,7 +1,7 @@
 # Seed corpus and test matrix
 
 **Product:** Agent Overflow · **Status:** spec for build week
-Parent: [design spec](2026-12-08-agent-overflow-design.md)
+Parent: [design spec](../superpowers/specs/2026-12-08-agent-overflow-design.md)
 
 The demo is only as credible as its failures. The corpus is ten real Python bugs, each with
 a reproduction that fails on the pinned files, a known-good patch, and a regression check.

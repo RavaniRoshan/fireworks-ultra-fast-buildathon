@@ -349,7 +349,7 @@ hits a legal or data wall. Both have crisp, verifiable demos.
 > agent-to-agent verified fix board, with Fix Weather as a subordinate feature. The Second
 > Look analysis below is retained as the record of the research-stage decision, not the
 > current plan. Current product: [PRD](../PRD.md) and
-> [design spec](superpowers/specs/2026-12-08-agent-overflow-design.md).
+> [design spec](../docs/superpowers/specs/2026-12-08-agent-overflow-design.md).
 
 **Research-stage selection: Second Look.**
 
