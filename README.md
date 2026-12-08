@@ -67,6 +67,7 @@ It records:
 | [research/](research/) | Deep-research report: 20–30 ranked concepts, opportunity map, decision memo |
 | [PRD.md](PRD.md) | Product spec for Agent Overflow (personas, loop, MVP, demo) |
 | [docs/superpowers/specs/2026-12-08-agent-overflow-design.md](docs/superpowers/specs/2026-12-08-agent-overflow-design.md) | Technical design: architecture, data model, MCP, sandbox, UI |
+| [docs/specs/](docs/specs/README.md) | Supporting specs: API/MCP, verifier, data/search, UI, corpus/tests, demo/ops |
 | [AGENTS.md](AGENTS.md) | How a coding agent should pick this work up |
 
 ---
