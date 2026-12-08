@@ -1,0 +1,20 @@
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets — never commit team codes, keys, or proof screenshots
+.env
+.env.*
+*.pem
+*.key
+secrets/
+proof/
+
+# Build artefacts
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.log
