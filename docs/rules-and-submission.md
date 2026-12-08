@@ -31,7 +31,7 @@ When the two disagree, the official rules win.
 |---|---|
 | Project overview | Intended user, problem, approach |
 | Public GitHub repo | Must stay accessible through judging |
-| Demo video on HackerSquad | Problem, on-screen run with real input, specific Nexus use |
+| Demo video on HackerSquad | Four beats: (1) the problem and who has it, (2) walkthrough incl. how Nexus was used with the coding agent and model option, (3) working demo run on screen with a real input, (4) say "My favorite feature about Fireworks Nexus is…" and give an example from the build |
 | Team + track info | All teammates, track, coding agent, model option |
 | Nexus usage proof | Redacted dashboard screenshot **per teammate**, models + usage/spend + estimated savings, plus a note linking each teammate's activity to the project |
 | HackerSquad intake | Exact link/instructions pending from organisers |

@@ -33,11 +33,11 @@ of a real user, and show a working demo by the end of the week.
 | Prizes | Up to **$100,000**, subject to rules and verification |
 | Access | Free Nexus access **for accepted builders** during the event |
 
-> **Date discrepancy, unresolved:** the Luma page lists "December 15 — Kickoff", while
-> the official rules say "Live kickoff Monday, December 14" and a build period of
-> December 14–20. December 14, 2026 is a Monday, so the rules page is internally
-> consistent and the Luma line is likely a typo. Plan for Dec 14 and treat Dec 15 as
-> the outer bound. See [docs/event-brief.md](docs/event-brief.md).
+> **Date discrepancy, resolved:** the Luma body text says "December 15 — Kickoff", but
+> the official site, the rules, the waiver, Fireworks' own X post ("Live kickoff is Mon,
+> Dec 14"), and even Luma's page header/JSON-LD all say **December 14**. The "Dec 15"
+> line is stale copy. Dec 15, 17:00 UTC is a Discord build stream, not the kickoff. See
+> [docs/event-brief.md](docs/event-brief.md).
 
 ---
 
@@ -74,10 +74,11 @@ It records:
 
 **As of 2026-12-08 (planning phase, six days before the build window).**
 
-- **No Fireworks Nexus access.** Free access is granted to *accepted builders* during
-  the buildathon. Our application/approval status is not confirmed in this repo — that
-  is an open item, not an assumption. Do not plan work that depends on credentials we
-  do not hold.
+- **No confirmed Nexus access yet.** The official site says "Register and claim your
+  Nexus Pro pass or credits" and "Mon, Dec 14 — Nexus access goes out", while Luma says
+  access is for *accepted builders*. Whether approval gates the pass is unresolved
+  (verification in progress). Treat credentials as unavailable until a teammate
+  personally holds them; do not plan work that depends on a login we have not done.
 - **Team composition must be 3–5 people**, each registered individually with a shared
   team code. Roster and codes are tracked outside this repo for privacy; confirm before
   the deadline.

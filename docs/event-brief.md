@@ -27,11 +27,13 @@ those pages; everything else is labelled as inference or open question.
 | Submission deadline | Mon **2026-12-21**, 07:59 UTC | rules §5 |
 | Judging | planned Mon 2026-12-21 | rules §9 |
 
-**Contradiction:** the Luma page's schedule line reads "December 15 — Kickoff". The rules
-page says "Live kickoff Monday, December 14" and "Start the project during the build
-period, beginning Monday, December 14." Dec 14, 2026 is a Monday; Dec 15 is a Tuesday.
-Inference: Luma has a typo. Planning assumption: **build starts Dec 14**; verify in the
-Fireworks Discord or at kickoff before relying on either date.
+**Contradiction, now resolved:** the Luma body line reads "December 15 — Kickoff", but
+every Fireworks-owned surface says Dec 14: the home page ("Mon, Dec 14 — Nexus access
+goes out. Live kickoff."), the rules ("Live kickoff Monday, December 14"), the waiver
+(dated Dec 3: "The live kickoff is Monday, December 14"), and Fireworks' X post of
+Dec 4 ("Live kickoff is Mon, Dec 14"). Luma's own header and JSON-LD also start on
+Dec 14. The "Dec 15" line is stale copy from an earlier description; Dec 15, 17:00 UTC
+is a Discord build stream. **Build starts Dec 14.**
 
 ## 3. Eligibility and registration
 
@@ -83,14 +85,20 @@ latency, and which countries are eligible. See the logistics research section.
 ## 7. Prizes and access — what we actually have
 
 - "Accepted builders will get free Fireworks Nexus access during the remote buildathon"
-  (event page).
+  (event page). The official site adds "Register and claim your Nexus Pro pass or credits"
+  and "Mon, Dec 14 — Nexus access goes out."
+- **Ultra-fast is not automatic.** From **Dec 15–19** Fireworks posts a daily challenge at
+  17:00 UTC; you complete it in a LinkedIn or X post, submit the link and a screenshot by
+  23:00 UTC, and Fireworks enables Ultra-fast on approved accounts "by the following day"
+  (home page, `/get-ultra-fast`). As of Dec 8 the challenge page says "No challenges
+  released yet."
 - Up to **$100,000** in prizes, subject to rules, prize verification, and geography
   (event page, rules §11).
 
-**Verified conclusion:** event resources (free Nexus access) are **conditional on
-acceptance**. As of 2026-12-08 this repo records **no confirmed Nexus access**, and the
-team's application status is not confirmed here. Any plan that assumes credentials,
-free inference, or prize money before acceptance is unsupported.
+**Conclusion as of 2026-12-08:** free access is real but *not in hand*: it goes out Dec 14,
+and the Ultra-fast mode itself must be earned through daily challenges after that. This
+repo records **no confirmed Nexus access**. Any plan that assumes credentials, free
+inference, or prize money before Dec 14 is unsupported.
 
 ## 8. Operational constraints that shape the build
 
